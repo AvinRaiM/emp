@@ -1,0 +1,10 @@
+name = input("Enter employee name: ")
+employee_id = input("Enter employee ID: ")
+department = input("Enter department: ")
+salary = float(input("Enter monthly salary: "))
+
+print("\nEmployee Details")
+print("Name:", name)
+print("Employee ID:", employee_id)
+print("Department:", department)
+print("Monthly Salary:", salary)
